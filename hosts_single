@@ -1,11 +1,11 @@
 # GitHub IP hosts Start
-# Auto update time: 2026-12-21 00:55:31 UTC+08:00
+# Auto update time: 2026-12-21 12:16:04 UTC+08:00
 # IP 可能会随时变化，为确保不错过重要更新，请前往 GitHub 项目页面 Star 这个仓库，以及时获取最新数据和信息
 # GitHub URL: https://github.com/ittuann/GitHub-IP-hosts
 
 140.82.114.26   alive.github.com
 172.182.252.137 api.github.com
-140.82.113.22   api.individual.githubcopilot.com
+140.82.112.22   api.individual.githubcopilot.com
 140.82.112.21   api.mcp.github.com
 185.199.110.133 avatars.githubusercontent.com
 185.199.110.133 avatars0.githubusercontent.com
@@ -13,43 +13,43 @@
 185.199.110.133 avatars2.githubusercontent.com
 20.85.130.105   broker.actions.githubusercontent.com
 185.199.110.133 camo.githubusercontent.com
-140.82.113.21   central.github.com
+140.82.114.22   central.github.com
 185.199.110.133 cloud.githubusercontent.com
-20.172.24.161   codeload.github.com
-140.82.112.22   collector.github.com
+20.169.109.161  codeload.github.com
+140.82.113.22   collector.github.com
 172.182.252.136 containers.pkg.github.com
 138.91.182.224  copilot-proxy.githubusercontent.com
-150.171.109.148 copilot-reports.github.com
+150.171.109.151 copilot-reports.github.com
 13.107.5.93     default.exp-tas.com
-140.82.112.22   dependabot-actions.githubapp.com
+140.82.113.22   dependabot-actions.githubapp.com
 185.199.110.133 desktop.githubusercontent.com
 172.182.252.136 docker-proxy.pkg.github.com
 172.182.252.136 docker.pkg.github.com
-140.82.114.21   education.github.com
+140.82.112.22   education.github.com
 185.199.110.133 favicons.githubusercontent.com
-140.82.114.21   fulcio.githubapp.com
-142.251.2.82    gcr.io
+140.82.114.22   fulcio.githubapp.com
+142.250.141.82  gcr.io
 172.182.252.136 ghcr.io
 20.169.109.160  gist.github.com
 185.199.110.154 github-cloud.githubusercontent.com
-16.15.191.30    github-cloud.s3.amazonaws.com
-52.217.197.194  github-com.s3.amazonaws.com
+16.15.244.202   github-cloud.s3.amazonaws.com
+16.182.40.146   github-com.s3.amazonaws.com
 185.199.110.154 github-registry-files.githubusercontent.com
 185.199.110.154 github-releases.githubusercontent.com
 185.199.110.105 github.blog
-20.172.24.160   github.com
-140.82.113.18   github.community
+4.236.95.112    github.com
+140.82.114.18   github.community
 20.99.227.183   github.dev
 185.199.110.215 github.githubassets.com
 151.101.193.194 github.global.ssl.fastly.net
 185.199.110.153 github.io
 185.199.110.133 github.map.fastly.net
-140.82.112.29   githubapp.com
-140.82.114.17   githubcopilot.com
+140.82.113.29   githubapp.com
+140.82.113.18   githubcopilot.com
 185.199.110.153 githubstatus.com
-140.82.113.22   launch.actions.githubusercontent.com
+140.82.113.21   launch.actions.githubusercontent.com
 172.182.252.137 lfs.github.com
-140.82.112.25   live.github.com
+140.82.113.26   live.github.com
 172.182.252.136 maven.pkg.github.com
 185.199.110.133 media.githubusercontent.com
 20.22.118.40    mpsghub.actions.githubusercontent.com
@@ -72,13 +72,13 @@
 185.199.110.133 raw.github.com
 185.199.110.133 raw.githubusercontent.com
 185.199.110.133 release-assets.githubusercontent.com
-140.82.113.21   results-receiver.actions.githubusercontent.com
+140.82.114.21   results-receiver.actions.githubusercontent.com
 172.182.252.136 rubygems.pkg.github.com
 20.85.130.105   run-actions-1-azure-eastus.actions.githubusercontent.com
-140.82.113.21   runner-auth.actions.githubusercontent.com
+140.82.113.22   runner-auth.actions.githubusercontent.com
 40.88.240.168   runnerghubeus1.actions.githubusercontent.com
 140.82.114.22   scanning-api.github.com
-150.171.109.151 setup-tools.actions.githubusercontent.com
+150.171.109.148 setup-tools.actions.githubusercontent.com
 172.182.252.136 swift.pkg.github.com
 140.82.114.21   timestamp.githubapp.com
 20.85.108.33    tokenghub.actions.githubusercontent.com
@@ -86,7 +86,7 @@
 172.182.252.130 uploads.github.com
 185.199.110.133 user-images.githubusercontent.com
 150.171.73.16   visualstudio.com
-150.171.109.145 vscode.dev
+150.171.109.150 vscode.dev
 13.107.42.16    vstoken.actions.githubusercontent.com
 
 # GitHub IP hosts End
